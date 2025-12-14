@@ -7,7 +7,7 @@
         <methods>
           <include name="teardown"/>
           <include name="setup"/>
-          <include name="logFirst3AlphabetsAndDiscountedPrice"/>
+          <include name="assertionsTest"/>
         </methods>
       </class> <!-- tests.Smart_Main -->
     </classes>
