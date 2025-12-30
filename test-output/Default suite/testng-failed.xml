@@ -6,8 +6,8 @@
       <class name="tests.Smart_Main">
         <methods>
           <include name="teardown"/>
+          <include name="combinePricesAfterDiscount"/>
           <include name="setup"/>
-          <include name="assertionsTest"/>
         </methods>
       </class> <!-- tests.Smart_Main -->
     </classes>

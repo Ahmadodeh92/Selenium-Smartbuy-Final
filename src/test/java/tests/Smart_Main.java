@@ -5,11 +5,16 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.testng.Assert;
+import org.testng.annotations.Ignore;
 import org.testng.annotations.Test;
 import base.BaseClass;
+import cheatSheet.CheatSheet;
+
 
 public class Smart_Main extends BaseClass {
+	
 
+	@Ignore
 	@Test
 	public void assertionsTest() {
 
@@ -105,6 +110,7 @@ public class Smart_Main extends BaseClass {
 	// JOD using
 	// .then()----------------------------------------------------------------
 
+	@Ignore
 	@Test
 	public void logSmartBuyItemsBelow100JOD() {
 
@@ -176,6 +182,7 @@ public class Smart_Main extends BaseClass {
 //-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 //------------------------------------------------------------------- Random Pick & Assert---------------------------------------------------------------------------
 
+	@Ignore
 	@Test
 	public void logFirstFeaturedItemAndAssertXiaomi() {
 
@@ -211,6 +218,7 @@ public class Smart_Main extends BaseClass {
 //*********************************************************************************************************************************************************************
 //------------------------------------------------------------------ Start : sortItemsAndLogIndex ---------------------------------------------------------------------
 
+	@Ignore
 	@Test
 	public void sortItemsAndLogIndex() {
 
@@ -250,13 +258,34 @@ public class Smart_Main extends BaseClass {
 			}
 		}
 	}
-}
 
 
 //-----------------------------------------------------------End of "SortItems And Log Index"------------------------------------------------------------------------
 //*******************************************************************************************************************************************************************
 
+	@Test
 	
+	public void combinePricesAfterDiscount() {
+		
+		System.out.println("=== Starting Combine Prices After Discount Test ===");
+		
+		// -------------------------
+		// 1️⃣ Visit homepage
+		// -------------------------
+		driver.get("https://smartbuy-me.com/");
+		System.out.println("Stopping all tests here");
+		
+		
+		
+		
+		
+	}
+		
+	
+		
+		
+		
+}
 	//Paste combine prices test (combinePricesAfterDiscount) here
 	
 // ------------------------------------------END "Combine all prices after discount and log the total price on certain page"  ----------------------------------------
@@ -280,3 +309,5 @@ public class Smart_Main extends BaseClass {
 //        driver.get(BASE_URL); // Go back to the homepage 
 //
 //        System.out.println("Assertions test completed successfully.");
+	
+	

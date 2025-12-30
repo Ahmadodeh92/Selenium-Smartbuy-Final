@@ -1,33 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="4" total="5" passed="0" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-20T19:30:13 EET" name="Default suite" finished-at="2025-12-20T19:30:34 EET" duration-ms="20873">
+  <suite started-at="2025-12-20T22:22:43 EET" name="Default suite" finished-at="2025-12-20T22:22:51 EET" duration-ms="7519">
     <groups>
     </groups>
-    <test started-at="2025-12-20T19:30:13 EET" name="Default test" finished-at="2025-12-20T19:30:34 EET" duration-ms="20873">
+    <test started-at="2025-12-20T22:22:43 EET" name="Default test" finished-at="2025-12-20T22:22:51 EET" duration-ms="7519">
       <class name="tests.Smart_Main">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Smart_Main@3d1cfad4]" started-at="2025-12-20T19:30:13 EET" name="setup" finished-at="2025-12-20T19:30:26 EET" duration-ms="12817" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Smart_Main@2cd2a21f]" started-at="2025-12-20T22:22:44 EET" name="setup" finished-at="2025-12-20T22:22:50 EET" duration-ms="6107" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="assertionsTest()[pri:0, instance:tests.Smart_Main@3d1cfad4]" started-at="2025-12-20T19:30:26 EET" name="assertionsTest" finished-at="2025-12-20T19:30:26 EET" duration-ms="247" status="PASS">
+        <test-method signature="combinePricesAfterDiscount()[pri:0, instance:tests.Smart_Main@2cd2a21f]" started-at="2025-12-20T22:22:50 EET" name="combinePricesAfterDiscount" finished-at="2025-12-20T22:22:51 EET" duration-ms="1237" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[Stop suite]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: Stop suite
+at tests.Smart_Main.combinePricesAfterDiscount(Smart_Main.java:275)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- assertionsTest -->
-        <test-method signature="logFirstFeaturedItemAndAssertXiaomi()[pri:0, instance:tests.Smart_Main@3d1cfad4]" started-at="2025-12-20T19:30:26 EET" name="logFirstFeaturedItemAndAssertXiaomi" finished-at="2025-12-20T19:30:29 EET" duration-ms="3313" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logFirstFeaturedItemAndAssertXiaomi -->
-        <test-method signature="logSmartBuyItemsBelow100JOD()[pri:0, instance:tests.Smart_Main@3d1cfad4]" started-at="2025-12-20T19:30:29 EET" name="logSmartBuyItemsBelow100JOD" finished-at="2025-12-20T19:30:32 EET" duration-ms="2657" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logSmartBuyItemsBelow100JOD -->
-        <test-method signature="sortItemsAndLogIndex()[pri:0, instance:tests.Smart_Main@3d1cfad4]" started-at="2025-12-20T19:30:32 EET" name="sortItemsAndLogIndex" finished-at="2025-12-20T19:30:33 EET" duration-ms="1634" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- sortItemsAndLogIndex -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Smart_Main@3d1cfad4]" started-at="2025-12-20T19:30:33 EET" name="teardown" finished-at="2025-12-20T19:30:34 EET" duration-ms="160" status="PASS">
+        </test-method> <!-- combinePricesAfterDiscount -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.Smart_Main@2cd2a21f]" started-at="2025-12-20T22:22:51 EET" name="teardown" finished-at="2025-12-20T22:22:51 EET" duration-ms="141" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
